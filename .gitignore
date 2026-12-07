@@ -1,0 +1,15 @@
+# secrets — never commit
+cf.env
+*.env
+admin-key.txt
+download/
+# local state dumps (contain live data)
+kv_dump*.json
+pic_*.json
+*_state*.json
+# old/legacy local dirs (contain credentials in metadata)
+power-income/
+ai-command-center/
+# misc
+node_modules/
+.DS_Store
